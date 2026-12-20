@@ -572,7 +572,7 @@
 <div class="update-strip" id="updateStrip">
   <div class="container">
     <span class="u-tag"><i class="dot"></i>更新</span>
-    <span class="u-text">2026-12-20 · Python 安装包已内置，点击即可直接下载</span>
+    <span class="u-text">2026-12-20 · GitHub Pages 适配：Python 安装包改用 Releases 直链</span>
     <a class="u-link" href="#changelog">查看更新记录 →</a>
     <button class="u-close" id="updateClose" aria-label="关闭更新提示" title="关闭">×</button>
   </div>
@@ -733,12 +733,12 @@
           <span class="py-mark" aria-hidden="true">Py</span>
           <div>
             <h3>需要 Python？直接下载本地安装包</h3>
-            <p>已随项目提供 Windows 安装包，点击按钮即可直接下载，<strong>不跳转官方网站</strong>。安装时请勾选 <span class="mono">Add python.exe to PATH</span>；该安装包自带 Tkinter，可直接运行本图形界面。</p>
-            <p class="py-file">python-3.9.11.exe · 26.7 MB · Windows 安装包 · <span title="SHA-256: 28c7a2b0d8c0634ce2c00ea76471873a85a1ebaf08cae1b4a431abbbbe94ca9e">SHA-256 28c7a2b0…4ca9e</span></p>
+            <p>Windows 安装包由 GitHub Releases 提供直链，点击按钮即可直接下载，<strong>不跳转官方网站</strong>。安装时请勾选 <span class="mono">Add python.exe to PATH</span>；该安装包自带 Tkinter，可直接运行本图形界面。</p>
+            <p class="py-file">python-3.9.11.exe · 26.7 MB · Windows 安装包 · GitHub Releases 直链 · <span title="SHA-256: 28c7a2b0d8c0634ce2c00ea76471873a85a1ebaf08cae1b4a431abbbbe94ca9e">SHA-256 28c7a2b0…4ca9e</span></p>
           </div>
         </div>
         <div class="python-dl-actions">
-          <a class="btn btn-primary btn-sm" href="downloads/python-3.9.11.exe" download="python-3.9.11.exe"><svg><use href="#i-download"/></svg>直接下载 Python 3.9.11</a>
+          <a class="btn btn-primary btn-sm" class="btn btn-primary btn-sm python-dl-link" href="downloads/python-3.9.11.exe" download="python-3.9.11.exe"><svg><use href="#i-download"/></svg>直接下载 Python 3.9.11</a>
           <span class="py-local-tag"><svg><use href="#i-check"/></svg>本地直链</span>
         </div>
       </div>
@@ -863,9 +863,9 @@ python teacher_gui.py</pre>
           <span class="log-dot"><svg><use href="#i-layout"/></svg></span>
           <div class="log-card">
             <div class="log-head"><span class="badge badge-new">最新</span><span class="log-date">2026-12-20</span></div>
-            <h3>网页优化：本地 Python 安装包直接下载</h3>
-            <p>移除跳转 python.org 官网的按钮，改为下载随包提供的 <span class="mono">python-3.9.11.exe</span>（Windows 安装包，约 26.7 MB），点击即可直接下载；同时修复界面预览大图被裁切的问题，并保留更新记录栏、顶部更新提示、移动端导航、返回顶部按钮与键盘可访问性优化。</p>
-            <div class="log-tags"><span class="log-tag">Python 直链</span><span class="log-tag">本地安装包</span><span class="log-tag">更新栏</span></div>
+            <h3>GitHub Pages 部署适配与图片修复</h3>
+            <p>GitHub 仓库不再存放 26.7 MB 的 Python 安装包，避免触发网页上传单文件 25 MB 的限制；页面部署到 GitHub Pages 后，会自动把 Python 下载按钮指向本仓库 Releases 中的 <span class="mono">python-3.9.11.exe</span> 直链。同时修复图库图片懒加载不显示与“主界面”大图被裁切的问题。</p>
+            <div class="log-tags"><span class="log-tag">GitHub Pages</span><span class="log-tag">Releases 直链</span><span class="log-tag">图片修复</span></div>
           </div>
         </article>
         <article class="log-item">
@@ -906,16 +906,16 @@ python teacher_gui.py</pre>
         <div>
           <div class="kicker">Download</div>
           <h2>下载并开始使用</h2>
-          <p>完整包包含主程序、依赖安装脚本、启动脚本、Python 安装包与说明文档。当前版本为图形界面版，新增抢答竞赛协议实现。</p>
+          <p>完整包包含主程序、依赖安装脚本、启动脚本与说明文档；Python 安装包通过上方按钮（GitHub Releases 直链）单独下载。</p>
           <div class="download-actions">
             <a class="btn btn-white btn-lg" href="JiYuTeacherGUI.zip" download><svg><use href="#i-download"/></svg>下载完整包 .zip</a>
             <a class="btn btn-outline-light btn-lg" href="teacher_gui.py" download><svg><use href="#i-file"/></svg>仅下载主程序</a>
           </div>
         </div>
         <div class="file-list">
-          <a class="file-row" href="downloads/python-3.9.11.exe" download="python-3.9.11.exe">
+          <a class="file-row python-dl-link" href="downloads/python-3.9.11.exe" download="python-3.9.11.exe">
             <span class="fico"><svg><use href="#i-python"/></svg></span>
-            <span class="fmeta"><b>python-3.9.11.exe</b><span>Python 3.9.11 Windows 安装包 · 26.7 MB</span></span>
+            <span class="fmeta"><b>python-3.9.11.exe</b><span>Python 3.9.11 Windows 安装包 · 26.7 MB · Releases 直链</span></span>
             <span class="dl">下载<svg><use href="#i-download"/></svg></span>
           </a>
           <a class="file-row" href="teacher_gui.py" download>
@@ -1058,6 +1058,31 @@ python teacher_gui.py</pre>
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
   });
+
+  // GitHub Pages: rewrite the Python installer links to this repo's Release asset.
+  // Repository files must stay below 25 MB, so the 26.7 MB installer lives in Releases.
+  (function () {
+    var PYTHON_RELEASE_FILE = 'python-3.9.11.exe';
+    // Fixed download URL for this project's Python installer (Release tag: jiyu).
+    // Note: github.com/.../releases/tag/jiyu is a web page, not a download link.
+    // The direct asset URL uses /releases/download/jiyu/...
+    var PYTHON_RELEASE_URL_OVERRIDE = 'https://github.com/win363639-ui/win363639-ui.github.io/releases/download/jiyu/python-3.9.11.exe';
+    var links = document.querySelectorAll('a.python-dl-link');
+    if (!links.length) return;
+    var url = PYTHON_RELEASE_URL_OVERRIDE;
+    if (!url) {
+      var match = window.location.hostname.match(/^([^.]+)\.github\.io$/i);
+      if (match) {
+        var owner = match[1];
+        var parts = window.location.pathname.split('/').filter(Boolean);
+        var repo = parts.length ? parts[0] : owner + '.github.io';
+        url = 'https://github.com/' + owner + '/' + repo + '/releases/latest/download/' + PYTHON_RELEASE_FILE;
+      }
+    }
+    if (url) {
+      links.forEach(function (link) { link.href = url; });
+    }
+  })();
 
   // Update strip close
   var updateStrip = document.getElementById('updateStrip');
